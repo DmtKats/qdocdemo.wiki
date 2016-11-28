@@ -16,5 +16,7 @@ For more information you can go [here](https://gstreamer.freedesktop.org/feature
 
 Installing GStreamer on Linux can be done using the package manager, in our case apt. All you need to do is:
 
-`apt-get update`
-`apt-get install gstreamer1.0`
+```Bash
+apt-get update
+apt-get install gstreamer1.0
+```

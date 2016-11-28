@@ -1,6 +1,6 @@
 # Introduction
 
-Taken from the GStreamer (main page)[https://gstreamer.freedesktop.org/]:
+Taken from the GStreamer [main page](https://gstreamer.freedesktop.org/):
 
 >What is GStreamer?
 >

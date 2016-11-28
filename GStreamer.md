@@ -20,3 +20,14 @@ Installing GStreamer on Linux can be done using the package manager, in our case
 apt-get update
 apt-get install gstreamer1.0
 ```
+# Architecture Overview
+
+GStreamer is a library written in C and utilizes GObject and GLib extensively. It provides language bindings in multiple languages, including Python and C++. It has support for multiple platforms including Windows, Linux, Android, iOS and OSX.
+
+# Design overview
+GStreamer handles the processing of media with the concept of a media pipeline. A pipeline is made up of a series of elements that handle the creation, processing and presentation of different kinds of media data. Media can be of any form, be it audio, video, text or any other type of data. Because elements know what kind of data they can accept as input and what data they produce, communication between elements can be negotiated even dynamically during runtime, allowing for complex and dynamic pipelines. 
+
+As previously stated, a pipeline comprises of a series of elements. There are 3 types of elements:
+* Sources: They produce media data. For example, this can be generated, read from disk, from the network or from a device.
+* Filters elements. These take data and perform certain operations on the data. These can take multiple forms and can have one or more import and one or more outputs. 
+* Sinks: These are data endpoints for a media pipeline. This can be for instance, a device, like a screen of a speaker or it can be output into a network.

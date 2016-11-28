@@ -3,7 +3,7 @@ Welcome to the tutorial for the <insert_stuff>. This tutorial will guide you thr
 If this tutorial is missing something you can either request an addition <here> or contribute!
 
 
-== Table of contents
+## Table of contents
 
 * [Setup](Setup)
 * [OpenCV](OpenCV)

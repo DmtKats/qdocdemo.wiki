@@ -22,10 +22,10 @@ If this tutorial is missing something you can either request an addition <here> 
 1. [1-Setup][setuplink]
 2. [2-GWT][gwtlink]
 3. [3-v4l2][v4l2link]
+⋅⋅1. Ordered sub-list
 4. [4-ScyPy][scypylink]
 5. [5-OpenCV][opencvlink]
 6. [6-GStreamer][gstlink]
-
 ⋅⋅1. [6.1-GStreamer component][gstcomplink]
 7. [7-GCC local][gcclocallink]
 8. [8-Profiling][proflink]

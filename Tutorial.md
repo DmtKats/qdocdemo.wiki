@@ -5,7 +5,7 @@ If this tutorial is missing something you can either request an addition <here> 
 
 ## Table of contents
 
-* [Setup](Setup)
+* [1-Setup][setuplink]
 * [OpenCV](OpenCV)
 * [GStreamer](GStreamer)
 * [GStreamer component](GStreamer component)
@@ -13,3 +13,5 @@ If this tutorial is missing something you can either request an addition <here> 
 * [Profiling](Profiling)
 * [GCC Remote](GCC-remote)
 * [Yocto](Yocto)
+
+[setuplink] (Setup)

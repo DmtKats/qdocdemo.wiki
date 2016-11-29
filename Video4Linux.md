@@ -26,8 +26,9 @@ apt-get update
 apt-get install python3-v4l2wrapper
 ```
 
-This will install the v4l2 bindings and the v4l2 wrapper. If you just want the bindings do instead
+This will install the v4l2 bindings and the v4l2 wrapper. If you just want the bindings just run
 ```Bash
+apt-get update
 apt-get install python3-v4l2
 ```
 

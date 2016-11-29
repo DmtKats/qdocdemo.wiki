@@ -3,6 +3,16 @@ Reference link definition
 -->
 [officialsite]: https://www.linuxtv.org/
 [apidoc]: https://www.linuxtv.org/downloads/v4l-dvb-apis-new/index.html
+[gcclink]: GCC
 # Introduction
 
 Video4Linux, or for sorter v4l, is an API and a set of drivers implementing it, for real time capture of video in Linux. There are multiple multiple usb, webcam and TV tuners supporting this API, thus making it easier for software developers to add video support to their applications. Currently, the supported version of v4l is version 2, or v4l2. For additional information you can check the [official site][officialsite] as well as the [Linux Media Subsystem Documentation][apidoc]
+
+# Overview of chapter
+
+For the QTec cameras, we support the v4l2 API. Thus, the features of the camera can be controlled via your applications. Not only do we support the c API, but we also provide a Python3 binding of the API, as well as the v4l2wrapper, a library that provides a simplified interface for handling all the features of the camera. In this tutorial we will go over the following:
+
+* Installation
+* Adding the 
+
+For now we will only talk about using v4l2 in Python. If you wish to see how to add v4l2 to a C application, please check out the tutorial on [GCC][gcclink]

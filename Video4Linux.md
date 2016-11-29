@@ -46,7 +46,12 @@ create_device_wrapper is the function that will generate the wrapper for us. All
 ```Python3
 wrapper = create_device_wrapper()
 ```
-You may get some warnings like:
-`
-INFO:v4l2wrapper:Unable to reset format on wrapper initialization, disabling reset
-`
+
+
+
+When creating the wrapper you may get some warnings like:
+`INFO:v4l2wrapper:Unable to reset format on wrapper initialization, disabling reset`.
+There is a limitation currently in v4l2 that there can only be one application that can actively capture from the camera. If another application is capturing when the wrapper tries to connect it cannot change characteristics that are actively being used for capture, like format, framerate, etc. To remove this warning you can do one of two things
+
+a. disable the application that is currently capturing
+b. set the wrapper so it does not try to reset controls 

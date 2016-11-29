@@ -14,4 +14,4 @@ If this tutorial is missing something you can either request an addition <here> 
 * [GCC Remote](GCC-remote)
 * [Yocto](Yocto)
 
-[setuplink] (Setup)
+[setuplink]: (Setup)

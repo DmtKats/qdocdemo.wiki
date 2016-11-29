@@ -3,7 +3,7 @@ Reference links. Use this for multiple similar links in a doc. Easy to change
 -->
 [setuplink]: (Setup)
 [gwtlink]: (GWT)
-[v4l2link]: (Video4Linux)
+[v4l2link]: Video4Linux
 [scypylink]: (ScyPy)
 [opencvlink]: (OpenCV)
 [gstlink]: (GStreamer)

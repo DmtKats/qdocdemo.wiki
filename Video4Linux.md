@@ -13,9 +13,29 @@ Video4Linux, or for sorter v4l, is an API and a set of drivers implementing it, 
 For the QTec cameras, we support the v4l2 API. Thus, the features of the camera can be controlled via your applications. Not only do we support the c API, but we also provide a Python3 binding of the API, as well as the v4l2wrapper, a library that provides a simplified interface for handling all the features of the camera. In this tutorial we will go over the following:
 
 * [Installation] (#installation)
-* Adding the 
+* [Adding the wrapper to a Python3 script] (#addingchap)
 
 For now we will only talk about using v4l2 in Python. If you wish to see how to add v4l2 to a C application, please check out the tutorial on [GCC][gcclink]
 
 
 # Installation<a name="installation"></a>
+
+On the command line run:
+```Bash
+apt-get update
+apt-get install python3-v4l2wrapper
+```
+
+This will install the v4l2 bindings and the v4l2 wrapper. If you just want the bindings do instead
+```Bash
+apt-get install python3-v4l2
+```
+
+# Adding the bindings and wrapper to a Python3 script<a name="addingchap"></a>
+
+Adding the bindings and wrapper is as simple as:
+
+```Python3
+import v4l2
+from v4l2wrapper import create_device_wrapper
+```

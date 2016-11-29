@@ -69,8 +69,6 @@ Color Mapping example: Red and Blue values automatically adjusted based on the m
 ![Channel Mapping: isolating blue channel](https://github.com/DmtKats/qdocdemo/blob/master/channel%20mapping%20blue.png)
 Channel Mapping example: isolating the blue channel
 
-
-
 - Image manipulation bar: allows for some simple image manipulations
  - Image subtraction: allows subtracting a reference image from the current camera image
  - Image division: allows dividing the current camera image by a reference image
@@ -99,3 +97,34 @@ Contrast Stretch example: Without contrast stretching vs with "Extremes Cutoff" 
 
 ![Histogram](https://github.com/DmtKats/qdocdemo/blob/master/histogram.png)
 Histogram example
+
+# Camera Features
+
+The Qtec cameras have a lot of special features which allow for very advanced functionality.
+
+## Pixel Formats
+
+The cameras support a variety of pixel formats for outputting the images:
+- Grayscale 8 or 16 bit (Big/Little Endian)
+- If using a sensor with a Bayer filter
+ - Decimated color formats (output images with half the sensor resolution by picking the color pixels directly from the bayer filter, no interpolation)
+     - RGB and BGR 24 bit (8 bit per color)
+     - RGBA and BGRA 32 bit (8 bit per color + alpha channel)
+ - RAW Bayer formats (can then be interpolated in order to generate full resolution color images)
+     - BGBG/GRGR
+     - GBGB/RGRG
+     - GRGR/BGBG
+     - RGRG/GBGB
+ - UYVY and YUYV 4:2:2
+ - HSV color space formats: Hue, Saturation, Value (8 bit per channel) instead of RGB (very useful for image processing)
+
+## Image Cropping
+
+Smaller images allow for a higher framerate.
+
+Therefore it is possible to select a smaller area of the sensor from which the images should be produced, this is referred to as cropping.
+With Qtec cameras the user is able to select multiple cropping areas to compose the image: up to eight regions with the same width but varying height.
+
+
+
+Moreover it is also possible to skip a certain number of image lines

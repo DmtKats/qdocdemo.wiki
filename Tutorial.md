@@ -7,7 +7,7 @@ Reference links. Use this for multiple similar links in a doc. Easy to change
 [scypylink]: (ScyPy)
 [opencvlink]: (OpenCV)
 [gstlink]: (GStreamer)
-[gstcomplink]: (GStreamer Component)
+[gstcomplink]: (GStreamer-Component)
 [gcclocallink]: (GCC-local)
 [proflink]: (Profiling)
 [gccremotelink]: (GCC-remote)
@@ -25,7 +25,7 @@ If this tutorial is missing something you can either request an addition <here> 
 4. [ScyPy][scypylink]
 5. [OpenCV][opencvlink]
 6. [GStreamer][gstlink]
-1. [GStreamer component][gstlink]
+1. [GStreamer component][gstcomplink]
 7. [GCC local][gcclocallink]
 8. [Profiling][proflink]
 9. [GCC Remote][gccremotelink]

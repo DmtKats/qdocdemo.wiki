@@ -40,3 +40,13 @@ Adding the bindings and wrapper is as simple as:
 import v4l2
 from v4l2wrapper import create_device_wrapper
 ```
+
+create_device_wrapper is the function that will generate the wrapper for us. All we have to do is:
+
+```Python3
+wrapper = create_device_wrapper()
+```
+You may get some warnings like:
+`
+INFO:v4l2wrapper:Unable to reset format on wrapper initialization, disabling reset
+`

@@ -100,11 +100,11 @@ Histogram example
 
 # Camera Features
 
-The Qtec cameras have a lot of special features which allow for very advanced functionality.
+The Qtec cameras have a lot of special features which allow for advanced functionality.
 
 ## Pixel Formats
 
-The cameras support a variety of pixel formats for outputting the images:
+The cameras support a variety of pixel formats for outputting the images (different applications require/benefit from using different formats):
 - Grayscale 8 or 16 bit (Big/Little Endian)
 - If using a sensor with a Bayer filter
  - Decimated color formats (output images with half the sensor resolution by picking the color pixels directly from the bayer filter, no interpolation)
@@ -120,11 +120,15 @@ The cameras support a variety of pixel formats for outputting the images:
 
 ## Image Cropping
 
-Smaller images allow for a higher framerate.
+Smaller images allow for a higher output framerate (as well as reducing the load on image processing applications).
 
 Therefore it is possible to select a smaller area of the sensor from which the images should be produced, this is referred to as cropping.
 With Qtec cameras the user is able to select multiple cropping areas to compose the image: up to eight regions with the same width but varying height.
 
+See the chapter on the [[Image Cropping Tab]] for more information.
 
+### Line skipping
 
-Moreover it is also possible to skip a certain number of image lines
+Moreover it is also possible to periodically skip a certain number of image lines: read one line and then skip 1, 2, 3, ... lines.
+
+### Binning

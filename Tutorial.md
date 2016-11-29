@@ -25,6 +25,7 @@ If this tutorial is missing something you can either request an addition <here> 
 4. [4-ScyPy][scypylink]
 5. [5-OpenCV][opencvlink]
 6. [6-GStreamer][gstlink]
+
 ⋅⋅1. [6.1-GStreamer component][gstcomplink]
 7. [7-GCC local][gcclocallink]
 8. [8-Profiling][proflink]

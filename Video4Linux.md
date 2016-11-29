@@ -46,13 +46,13 @@ create_device_wrapper is the function that will generate the wrapper for us. All
 ```Python3
 wrapper = create_device_wrapper()
 ```
+<!---
 There are optional keyword arguments that can be used to control the behavior of the wrapper:
 
 * reset: You can make the controls be reset on wrapper creation to the device defaults by adding the keyword reset=True
 * logging_level
 * v4l2_presets: If you wish to have certain control values to be set when the wrapper is created you can pass a dict with control name/value pairs. For example:
 ```Python3
-asd
 ```
 
 When creating the wrapper you may get some warnings like:
@@ -61,3 +61,4 @@ There is a limitation currently in v4l2 that there can only be one application t
 
 a. disable the application that is currently capturing
 b. set the wrapper so it does not try to reset controls 
+-->

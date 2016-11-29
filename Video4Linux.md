@@ -14,6 +14,9 @@ For the QTec cameras, we support the v4l2 API. Thus, the features of the camera 
 
 * [Installation] (#installation)
 * [Adding the wrapper to a Python3 script] (#addingchap)
+* [Capture an image] (#capture)
+* [Get and set controls] (#getsetctrl)
+* [Streaming video] (#streaming)
 
 For now we will only talk about using v4l2 in Python. If you wish to see how to add v4l2 to a C application, please check out the tutorial on [GCC][gcclink]
 
@@ -62,3 +65,10 @@ There is a limitation currently in v4l2 that there can only be one application t
 a. disable the application that is currently capturing
 b. set the wrapper so it does not try to reset controls 
 -->
+
+# Getting an image <a name="capture"></a>
+
+# setting control properties <a name="getsetctrl"></a>
+
+# streaming video <a name="streaming"></a>
+
